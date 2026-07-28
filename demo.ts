@@ -1,1 +1,1 @@
-let demo : string = "Hello, TypeScript!";
+let demo : string = "Git-Study";
